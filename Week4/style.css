@@ -1,0 +1,262 @@
+
+/* COLOR PALETTE */
+
+:root {
+    --soft-blush: #ffe5ec;
+    --pastel-pink: #ffc2d1;
+    --cherry-blossom: #ffb3c6;
+    --cotton-candy: #ff8fab;
+    --petal-rouge: #fb6f92;
+}
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+}
+
+body {
+    background-color: var(--petal-rouge);
+
+    /* POLKA DOT BACKGROUND */
+    background-image:
+        radial-gradient(var(--soft-blush) 1.5px, transparent 1.5px),
+        radial-gradient(var(--soft-blush) 1.5px, var(--petal-rouge) 1.5px);
+
+    background-size: 20px 20px;
+    background-position: 0 0, 10px 10px;
+
+    color: #590d22;
+    font-family: Arial, sans-serif;
+}
+
+/* GINGHAM EDGES */
+.gingham-frame {
+    position: fixed;
+    inset: 0;
+    border: 10px solid transparent;
+
+    border-image: repeating-conic-gradient(
+        var(--pastel-pink) 0% 25%,
+        white 0% 50%
+    ) 10;
+
+    pointer-events: none;
+    z-index: 20;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    position: sticky;
+    top: 0;
+    background-color: var(--cotton-candy);
+    padding: 1.2rem 3rem;
+    z-index: 15;
+}
+
+.nav-buttons {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: nowrap;
+}
+
+.nav-buttons a {
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 1rem;
+    white-space: nowrap;
+}
+
+/* WELCOME SECTION */
+.welcome {
+    min-height: 40vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 3rem 2rem;
+}
+
+.welcome h1 {
+    font-size: 3rem;
+    color: #590d22;
+    margin-bottom: 1rem;
+
+    background-color: #ffe5ec;
+    padding: 1rem 1.8rem;
+    border: 2px solid #ffb3c6;
+    border-radius: 15px;
+}
+
+.welcome p {
+    font-size: 1.2rem;
+    color: #590d22;
+    max-width: 600px;
+
+    background-color: #ffe5ec;
+    padding: 0.8rem 1.2rem;
+    border-radius: 12px;
+}
+
+/* GRID LAYOUT */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 2rem;
+    padding: 2rem 4rem;
+}
+
+/* CARDS */
+.card {
+    background-color: var(--pastel-pink);
+    border: 3px solid var(--cherry-blossom);
+    border-radius: 25px;
+    padding: 2.5rem;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    flex-wrap: nowrap;
+    gap: 1rem;
+
+    min-height: 280px;
+}
+
+.card h2 {
+    font-size: 1.7rem;
+    color: #590d22;
+    margin-bottom: 0.5rem;
+}
+
+.card p {
+    font-size: 1rem;
+    color: #590d22;
+    line-height: 1.6;
+}
+
+/* LINKS AND BUTTONS */
+.card a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background-color: var(--cotton-candy);
+
+    padding: 0.7rem 1.2rem;
+    border-radius: 20px;
+
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.card a:hover {
+    background-color: var(--petal-rouge);
+}
+
+/* SOCIAL LINKS */
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 0.7rem;
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--cotton-candy);
+    text-align: center;
+    padding: 2rem;
+    color: white;
+    font-size: 1rem;
+    margin-top: 2rem;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media screen and (max-width: 720px) {
+
+    html {
+        font-size: 12px;
+    }
+
+    .gingham-frame {
+        border-width: 7px;
+    }
+
+    .navbar {
+        padding: 1.2rem 1.5rem;
+    }
+
+    .nav-buttons {
+        gap: 0.3rem;
+    }
+
+    .nav-buttons a {
+        font-size: 0.85rem;
+    }
+
+    .welcome {
+        min-height: 40vh;
+        padding: 2rem 1rem;
+    }
+
+    .welcome h1 {
+        font-size: 2.5rem;
+    }
+
+    .welcome p {
+        font-size: 1.1rem;
+    }
+
+    .grid-container {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        padding: 1.5rem;
+        gap: 1.5rem;
+    }
+
+    .card {
+        min-height: calc(100svh - 5rem);
+        padding: 2rem;
+    }
+
+    .card h2 {
+        font-size: 2rem;
+    }
+
+    .card p {
+        font-size: 1.2rem;
+    }
+
+    .social-links {
+        gap: 0.5rem;
+    }
+
+    .social-links a {
+        font-size: 0.9rem;
+        padding: 0.7rem 0.8rem;
+    }
+
+    footer {
+        font-size: 1rem;
+    }
+
+}
