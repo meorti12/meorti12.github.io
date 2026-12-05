@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saiko Berry Weather 🍓</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>🍓 Saiko Berry Weather</h1>
+        <p>Your little weekly weather forecast ♡</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Let's check the weather!</h2>
+            <p id="location">Waiting for your location...</p>
+            <p id="status">Please allow location access when your browser asks.</p>
+        </section>
+
+        <section class="sun-section">
+            <div class="sun-card">
+                <h2>🌅 Sunrise</h2>
+                <p id="sunrise">Loading...</p>
+            </div>
+
+            <div class="sun-card">
+                <h2>🌇 Sunset</h2>
+                <p id="sunset">Loading...</p>
+            </div>
+        </section>
+
+        <h2 class="forecast-title">Your 7-Day Forecast 🎀</h2>
+
+        <section id="forecast" class="forecast-grid">
+            <!-- Weather cards will be added here by JavaScript -->
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with ♡ by Saiko Berry 🍓</p>
+        <p>Weather data provided by Open-Meteo</p>
+    </footer>
+
+</body>
+</html>
