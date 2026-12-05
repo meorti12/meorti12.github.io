@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saiko Berry | Cozy Corner</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>🍓 Saiko Berry's Cozy Corner</h1>
+        <p>A little place for games, creativity, and cozy moments!</p>
+
+        <button id="menu-button">☰ Menu</button>
+
+        <nav id="navigation" class="hidden">
+            <a href="#welcome">Home</a>
+            <a href="#about">About</a>
+            <a href="#tasks">My To-Do List</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="welcome" class="welcome">
+            <h2>Welcome to my little corner! ♡</h2>
+            <p>Stay a while, explore, and make yourself at home.</p>
+
+            <button id="theme-button">Change Theme 🎀</button>
+        </section>
+
+        <section id="about" class="card">
+            <h2>About This Space 🍰</h2>
+            <p>
+                This is a cozy space inspired by gaming, creativity,
+                and all things cute.
+            </p>
+
+            <p id="hover-message">
+                ✨ Hover over this card for a little surprise!
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Leave a Little Message 💌</h2>
+            <p>Click inside the box to activate it!</p>
+
+            <input
+                type="text"
+                id="message-input"
+                placeholder="Write something here..."
+            >
+
+            <p id="input-message">Your message box is waiting!</p>
+        </section>
+
+        <section id="tasks" class="card">
+            <h2>My Little To-Do List 📝</h2>
+            <p>Add something you want to get done!</p>
+
+            <div class="task-entry">
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="Enter a task..."
+                >
+
+                <button id="add-task">Add Task +</button>
+            </div>
+
+            <ul id="task-list"></ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with ♡ by Saiko Berry 🍓</p>
+    </footer>
+
+</body>
+</html>
